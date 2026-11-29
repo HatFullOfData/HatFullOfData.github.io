@@ -31,9 +31,10 @@ I am not going to give a full introduction to SVG here in this post. I recommend
 Given the resources in the post above we can write a very simple SVG statement that would work on a web page with the following code.
 
 ```xml
-
-       
-
+<svg xmlns='http://www.w3.org/2000/svg' 
+   viewBox='0 0 100 100'>
+       <circle cx='50' cy='50' r='40' fill='red' />
+</svg>
 ```
 
 The above code draws a circle filled in with red. It is centered in the drawing area and if the area is 100px its radius will 40px, and if expanded to to 400px square the radius will expand to 160px.
@@ -42,9 +43,9 @@ In order to use the above code we need to do two things, firstly encode the code
 
 ```xml
 "data:image/svg+xml;utf8, " & EncodeUrl(
-    "
-       
-    "
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+       <circle cx='50' cy='50' r='40' fill='red' />
+    </svg>"
 )
 ```
 
