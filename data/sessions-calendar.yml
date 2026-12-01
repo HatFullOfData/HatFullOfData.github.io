@@ -19,6 +19,7 @@
   image: ESPC.svg
   sessions:
     - session: when-users-leave
+      slides: ESPC 2026 When Users Leave.pdf
     - session: fabric-dataverse
 
 - date: "2026-12-07"
