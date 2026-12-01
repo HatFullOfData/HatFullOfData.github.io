@@ -17,6 +17,9 @@
   description: When Users Leave - The Ripple Effect Across Microsoft 365 and Power Platform
   website: https://espc.tech/conference/espc-2026/
   image: ESPC.svg
+  sessions:
+    - session: when-users-leave
+    - session: fabric-dataverse
 
 - date: "2026-12-07"
   event: D365PPUG London All day
