@@ -1,5 +1,6 @@
 ---
 title: Microsoft Fabric for the Power Platform Maker
+image: cover.png
 ---
 
 ## Description
