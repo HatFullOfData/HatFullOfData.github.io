@@ -4,7 +4,7 @@ description:
 slug: 40-years-of-being-an-adult
 date: 2026-12-06 00:00:00+0000
 lastmod: 2026-12-06 00:00:00+0000
-image: cover.png
+image: card.png
 categories:
     - Power Automate
 ---
@@ -12,8 +12,6 @@ categories:
 ## Introduction
 
 I am doing a session on the best ways to transform data from Power Automate. The session message will be to not use Power Automate for complex data transformations but call something else. Rather than just show look it transformed data each demo is going to end with sending an adaptive card to Teams.
-
-![Card showing a Fabric icon, title Week 2026-11-08 and then 3 lines showing sales results](card.png)
 
 This will all be done from a child flow. Rather than explaining how I built the child flow before I do the demos this post is the explanation. I also need some public images to use in the card and so they will be at the end of this post.
 
