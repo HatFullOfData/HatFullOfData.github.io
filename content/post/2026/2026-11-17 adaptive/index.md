@@ -115,4 +115,4 @@ The real reason for this blog post is to publicly publish the images I'm going t
 ![Power BI](powerbi.png)
 ![Fabric](fabric.png)
 ![SQL](sql.png)
-![Data Pipeline](pipeline.png)
+![AzureFunction](azure.png)
