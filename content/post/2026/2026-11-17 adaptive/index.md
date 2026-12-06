@@ -11,7 +11,7 @@ categories:
 
 ## Introduction
 
-I am doing a session on the best ways to transform data from Power Automate is perhaps to not use Power Automate but call something else. Rather than just show look it transformed data each demo is going to end with sending an adaptive card to Teams.
+I am doing a session on the best ways to transform data from Power Automate. The session message will be to not use Power Automate for complex data transformations but call something else. Rather than just show look it transformed data each demo is going to end with sending an adaptive card to Teams.
 
 ![Card showing a Fabric icon, title Week 2026-11-08 and then 3 lines showing sales results](card.png)
 
