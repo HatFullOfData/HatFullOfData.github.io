@@ -1,7 +1,7 @@
 ---
 title: Post Adaptive Card from Power Automate
 description: 
-slug: 40-years-of-being-an-adult
+slug: adaptive
 date: 2026-12-06 00:00:00+0000
 lastmod: 2026-12-06 00:00:00+0000
 image: card.png
