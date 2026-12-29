@@ -8,6 +8,8 @@ image: cover.png
 categories:
     - Community
     - Adoption
+tags:
+    - 2026-2027
 ---
 
 Today I turned 58, which means that, according to UK law, I've now been an adult for 40 years.

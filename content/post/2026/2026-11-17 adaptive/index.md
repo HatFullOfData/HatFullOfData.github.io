@@ -7,6 +7,8 @@ lastmod: 2026-12-06 00:00:00+0000
 image: card.png
 categories:
     - Power Automate
+tags:
+    - 2026-2027
 ---
 
 ## Introduction

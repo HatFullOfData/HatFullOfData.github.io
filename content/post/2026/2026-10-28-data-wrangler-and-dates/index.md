@@ -7,6 +7,8 @@ lastmod: 2026-10-28 00:00:00+0000
 image: datawrangler.svg
 categories:
     - Microsoft Fabric
+tags:
+    - 2026-2027
 ---
 
 Data Wrangler is one of my favourite tools within Microsoft Fabric. It has taught me lots of different ways to do simple transformations to a dataframe within a notebook. So with a client I plowed in to show them a demo, and in true me fashion it broke. I spent a little time solving the problem and whenever you solve a technical issue you should write a blog post, so you remember it next time!

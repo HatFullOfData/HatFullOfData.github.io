@@ -7,6 +7,8 @@ lastmod: 2026-11-03 00:00:00+0000
 image: cover.png
 categories:
     - Azure
+tags:
+    - 2026-2027
 ---
 
 Azure is not my comfort zone, but I got fed up of asking users to load csv files into a lakehouse in my Fabric Introduction workshop. That will not match the reality back in the office. Although there might be the odd csv file being loaded, it is more likely to be API calls. I wanted to keep the API calls simple and guaranteed results. This means I needed to create own from my own sample data. So that future-me has a chance of understanding this here is my blog post.

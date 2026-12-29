@@ -8,6 +8,8 @@ image: cover.png
 categories:
     - Microsoft Fabric
     - Power Automate
+tags:
+    - 2026-2027
 ---
 
 ## Introduction
