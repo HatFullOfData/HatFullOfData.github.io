@@ -1,7 +1,7 @@
 ---
 title: Project
 description: Microsoft Project guides for planning work, managing tasks and dependencies, tracking delivery, and reporting project progress with clarity for teams.
-image:
+image: project.png
 aliases:
     - /category/project/
 

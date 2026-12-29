@@ -1,7 +1,7 @@
 ---
 title: SVG
 description: SVG guides for creating data-driven visuals, icons, animation, and interactive design elements for more expressive Power BI reports and dashboards alike.
-image: cover.svg
+image: svgicon.svg
 aliases:
     - /category/svg/
 
