@@ -7,6 +7,7 @@ lastmod: 2026-10-28 00:00:00+0000
 image: datawrangler.svg
 categories:
     - Microsoft Fabric
+    - Notebooks
 tags:
     - 2026-2027
 ---

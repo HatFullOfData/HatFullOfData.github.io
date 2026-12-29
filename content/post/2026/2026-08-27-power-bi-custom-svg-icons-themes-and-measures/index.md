@@ -61,7 +61,7 @@ My Old Blog Post - [https://hatfullofdata.blog/svg-in-power-bi-7-using-theme-fil
 
 I had three icons I liked
 
-![Three sheilds, green with a tick, amber with an exclamation mark and red with a cross](icons.svg)
+![Three shields, green with a tick, amber with an exclamation mark and red with a cross](icons.svg)
 
 From these I made a theme file. Note that the SVG needs to be a single line for each icon and the colour hex codes start with %23. Remember to replace " with ' inside your SVG. And this can be added to an existing theme file. Load the theme file into you Power BI report.
 
@@ -113,4 +113,4 @@ Of course icons need a key. So a table of Column, Icon, Description would be a g
 
 [^access]: Yes I'm aware of colour blindness, hence I include a shape and yes I'm aware of cultural meanings of colours vary around the world.
 
-[^admin] Lets not argue if 1 admin is okay, thats not the point here. 
+[^admin]: Lets not argue if 1 admin is okay, thats not the point here. 

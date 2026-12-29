@@ -1,6 +1,6 @@
 ---
 title: Post Adaptive Card from Power Automate
-description: 
+description: Learn how to use Power Automate to send an adaptive card to MS Teams.
 slug: adaptive
 date: 2026-12-06 00:00:00+0000
 lastmod: 2026-12-06 00:00:00+0000
