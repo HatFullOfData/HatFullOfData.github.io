@@ -1,7 +1,7 @@
 ---
 title: Notebooks
 description: Microsoft Fabric notebook guides for data engineering, automation, configuration, and working with lakehouse data using code.
-image:
+image: notebook.svg
 aliases:
     - /category/notebooks/
     - /category/microsoft-fabric/notebooks/

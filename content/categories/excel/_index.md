@@ -1,7 +1,7 @@
 ---
 title: Excel
 description: Excel tips, Power Query techniques, VBA examples, and practical ways to improve everyday data and reporting workflows.
-image:
+image: Excel.svg
 aliases:
     - /category/excel/
 

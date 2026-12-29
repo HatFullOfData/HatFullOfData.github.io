@@ -1,7 +1,7 @@
 ---
 title: Entra
 description: Microsoft Entra guides for identity, access, service principals, and securely connecting Microsoft services and automation.
-image:
+image: entra.svg
 aliases:
     - /category/entra/
 
